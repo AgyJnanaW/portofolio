@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | I Wayan Agy Jnana Waskita</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            scroll-behavior: smooth;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8fbff;
+            color: #1f2937;
+        }
+        .navbar {
+            background: rgba(13, 110, 253, 0.95) !important;
+            backdrop-filter: blur(6px);
+        }
+        .navbar-brand, .nav-link {
+            color: #ffffff !important;
+            font-weight: 500;
+        }
+        .nav-link:hover {
+            color: #dbeafe !important;
+        }
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, #0d6efd, #2563eb, #3b82f6);
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+        .hero h1 {
+            letter-spacing: 1px;
+        }
+        .section-padding {
+            padding: 90px 0;
+        }
+        h2 {
+            color: #0d6efd;
+        }
+        .card {
+            border: none;
+            border-radius: 18px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background-color: #ffffff;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(13, 110, 253, 0.15);
+        }
+        table {
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        table th {
+            background-color: #e0ecff;
+            color: #0d6efd;
+        }
+        table td {
+            background-color: #ffffff;
+        }
+        footer {
+            background: linear-gradient(135deg, #0d6efd, #2563eb);
+            color: white;
+        }
+        a {
+            color: #0d6efd;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">Portofolio</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Keterampilan</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Project</a></li>
+                <li class="nav-item"><a class="nav-link" href="#case">Case Study</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold">I WAYAN AGY JNANA WASKITA</h1>
+        <p class="lead">Mahasiswa Sistem Komputer | ITB Stikom Bali</p>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="section-padding" id="about">
+    <div class="container">
+        <div class="row">
+            <div class="col text-center">
+                <h2 class="fw-bold mb-4">Tentang Saya</h2>
+                <p>
+                    Saya adalah mahasiswa ITB Stikom Bali jurusan Sistem Komputer. 
+                    Memiliki ketertarikan pada bidang teknologi, pemrograman, dan pengembangan sistem berbasis komputer.
+                </p>
+                <table class="table table-bordered mt-4">
+                    <tr><th>Nama Lengkap</th><td>I WAYAN AGY JNANA WASKITA</td></tr>
+                    <tr><th>NIM</th><td>240010136</td></tr>
+                    <tr><th>Program Studi</th><td>Sistem Komputer</td></tr>
+                    <tr><th>Universitas</th><td>ITB Stikom Bali</td></tr>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section class="section-padding bg-light" id="skills">
+    <div class="container">
+        <div class="row text-center">
+            <h2 class="fw-bold mb-5">Keterampilan</h2>
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Pemrograman</h5>
+                        <p class="card-text">Java, HTML, CSS, JavaScript</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Tools</h5>
+                        <p class="card-text">NetBeans, VS Code, GitHub</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Soft Skills</h5>
+                        <p class="card-text">Kerja Tim, Problem Solving, Komunikasi</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section class="section-padding bg-light" id="projects">
+    <div class="container">
+        <div class="row text-center">
+            <h2 class="fw-bold mb-5">Project Based Learning</h2>
+
+            <div class="col-md-6 mb-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body text-start">
+                        <h5 class="card-title fw-bold">Website Biodata Mahasiswa</h5>
+                        <p class="card-text">
+                            Website mahasiswa yang memiliki fitur login serta CRUD (Create, Read, Update, Delete).
+                            Website ini digunakan untuk menyimpan data mahasiswa seperti nama, NIM, alamat, nomor HP,
+                            dan data lainnya ke dalam database untuk mendukung kebutuhan perkuliahan.
+                        </p>
+                        <p class="mb-1"><strong>Teknologi:</strong> HTML, CSS, PHP</p>
+                        <p><strong>Database:</strong> MySQL</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body text-start">
+                        <h5 class="card-title fw-bold">Aplikasi Monitoring Data Sensor Berbasis Java GUI</h5>
+                        <p class="card-text">
+                            Aplikasi desktop berbasis Java GUI yang digunakan untuk memonitor dan menampilkan data sensor
+                            secara real-time dalam bentuk tabel maupun grafik, sehingga memudahkan proses analisis data.
+                        </p>
+                        <p><strong>Teknologi:</strong> Java, Java GUI</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Case Based Learning Section -->
+<section class="section-padding" id="case">
+    <div class="container">
+        <div class="row text-center">
+            <h2 class="fw-bold mb-5">Case Based Learning</h2>
+
+            <div class="col-md-8 mx-auto">
+                <div class="card shadow-sm">
+                    <div class="card-body text-start">
+                        <h5 class="card-title fw-bold">Analisis Sistem Informasi Penjualan Pada Toko Baju</h5>
+                        <p class="card-text">
+                            Studi kasus ini berfokus pada aktivitas penjualan di Toko Baju ABC yang memanfaatkan sistem
+                            informasi penjualan sebagai media utama. Sistem ini dapat diakses oleh admin, pengunjung,
+                            dan member untuk melihat katalog produk, namun hanya member yang memiliki hak untuk melakukan
+                            transaksi pembelian.
+                        </p>
+                        <p class="card-text">
+                            Admin berperan penting dalam mengelola data member, mengatur transaksi penjualan, serta
+                            memberikan saran dan masukan strategis kepada toko berdasarkan data penjualan yang tersedia
+                            dalam sistem.
+                        </p>
+                        <p><strong>Fokus Analisis:</strong> Sistem Informasi Penjualan, Manajemen Data, Proses Bisnis</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="section-padding" id="contact">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-4">Kontak</h2>
+        <p>Email: <a href="mailto:240010136@stikom-bali.ac.id">240010136@stikom-bali.ac.id</a></p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-3 text-center">
+    <p class="mb-0">&copy; 2026 I Wayan Agy Jnana Waskita</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
